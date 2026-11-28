@@ -16,10 +16,10 @@
             "language": "JavaScript",
             "license": "MIT",
             "last_commit": "2026-10-26T07:31:15Z",
-            "open_issues": 88,
+            "open_issues": 89,
             "owner": "NaturalNode",
             "repo": "natural",
-            "stars": 10884,
+            "stars": 10883,
             "topics": []
           },
           "first_seen": "2026-08-29T00:31:52.243Z"
@@ -236,7 +236,7 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T13:57:22Z",
-            "open_issues": 1318,
+            "open_issues": 1332,
             "owner": "huggingface",
             "repo": "sentence-transformers",
             "stars": 19313,
@@ -424,7 +424,7 @@
             "open_issues": 40,
             "owner": "sebastianruder",
             "repo": "NLP-progress",
-            "stars": 22954,
+            "stars": 22950,
             "topics": [
               "dialogue",
               "machine-learning",
@@ -452,7 +452,7 @@
             "open_issues": 3,
             "owner": "keon",
             "repo": "awesome-nlp",
-            "stars": 19189,
+            "stars": 19187,
             "topics": [
               "awesome",
               "awesome-list",
@@ -594,7 +594,7 @@
             "language": null,
             "license": "MIT",
             "last_commit": "2021-08-08T05:14:02Z",
-            "open_issues": 0,
+            "open_issues": 1,
             "owner": "ksopyla",
             "repo": "awesome-nlp-polish",
             "stars": 309,
@@ -756,7 +756,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T23:59:34.397Z",
+    "last_updated": "2026-11-28T22:28:01.344Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of anything remotely related to linguistics",
@@ -768,7 +768,7 @@
       "open_issues": 0,
       "owner": "theimpossibleastronaut",
       "repo": "awesome-linguistics",
-      "stars": 467,
+      "stars": 469,
       "topics": [
         "awesome-list",
         "language",
