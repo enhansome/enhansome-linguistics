@@ -16,10 +16,10 @@
             "language": "JavaScript",
             "license": "MIT",
             "last_commit": "2026-10-26T07:31:15Z",
-            "open_issues": 89,
+            "open_issues": 90,
             "owner": "NaturalNode",
             "repo": "natural",
-            "stars": 10883,
+            "stars": 10884,
             "topics": []
           },
           "first_seen": "2026-08-29T00:31:52.243Z"
@@ -236,10 +236,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T13:57:22Z",
-            "open_issues": 1332,
+            "open_issues": 1340,
             "owner": "huggingface",
             "repo": "sentence-transformers",
-            "stars": 19313,
+            "stars": 19315,
             "topics": []
           },
           "first_seen": "2026-08-29T00:31:52.243Z"
@@ -449,10 +449,10 @@
             "language": null,
             "license": "CC0-1.0",
             "last_commit": "2026-11-20T23:32:14Z",
-            "open_issues": 3,
+            "open_issues": 4,
             "owner": "keon",
             "repo": "awesome-nlp",
-            "stars": 19187,
+            "stars": 19192,
             "topics": [
               "awesome",
               "awesome-list",
@@ -506,7 +506,7 @@
             "open_issues": 12,
             "owner": "niderhoff",
             "repo": "nlp-datasets",
-            "stars": 6012,
+            "stars": 6011,
             "topics": []
           },
           "first_seen": "2026-08-29T00:31:52.243Z"
@@ -756,7 +756,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T22:28:01.344Z",
+    "last_updated": "2026-11-29T22:38:11.592Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of anything remotely related to linguistics",
